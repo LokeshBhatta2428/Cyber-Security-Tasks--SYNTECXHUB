@@ -25,7 +25,6 @@ def scan_port(host, port):
     finally:
         s.close()
 
-
 def threaded_scan(host, start_port, end_port):
     threads = []
     
@@ -36,7 +35,6 @@ def threaded_scan(host, start_port, end_port):
 
     for t in threads:
         t.join()
-
 
 def main():
     host = input("Enter target host (IP or domain): ")
